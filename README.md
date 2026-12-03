@@ -82,7 +82,7 @@ La siguiente imagen resume el flujo funcional del agente OMM, incluyendo validac
 
 - `Evaluacion_Parcial_3_Hotel_El_Almendro_.ipynb` → notebook principal del proyecto.
 - `Info Hotel El Almendro Ev3.pdf` → informe técnico de la evaluación.
-- `Arquitectura_Agente_OMM_EP3.png` → diagrama de arquitectura funcional.
+- `Diagrama Arquitectura Agente.png` → diagrama de arquitectura funcional.
 - `Grafico 1.png` → evidencia gráfica de resultados.
 - `Grafico 2.png` → evidencia gráfica de monitoreo / dashboard.
 
