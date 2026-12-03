@@ -12,7 +12,7 @@ El proyecto incorpora métricas de desempeño, análisis de registros, dashboard
 
 La siguiente imagen resume el flujo funcional del agente OMM, incluyendo validación de entrada, planificación, ejecución de herramientas, evaluación de evidencia, respuesta, memoria y observabilidad transversal.
 
-![Arquitectura del Agente OMM EP3](./Arquitectura_Agente_OMM_EP3.png)
+![Arquitectura del Agente OMM EP3](./Diagrama%20Arquitectura%20Agente.png)
 
 ---
 
